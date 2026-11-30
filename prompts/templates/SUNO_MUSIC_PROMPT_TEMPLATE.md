@@ -77,7 +77,7 @@ Sunoで声色・感情・楽器を確実に反映させるため、**歌詞の�
 ```
 
 #### **必須要素**
-1. **セクション名**: `Intro`, `Verse`, `Pre-Chorus`, `Chorus`, `Bridge`, `Outro`
+1. **セクション名**: `Intro`, `Verse`, `Pre-Chorus`, `Chorus`, `Bridge`, `Final Pre-Chorus`, `Final Chorus`, `Outro`
 2. **楽器/雰囲気**（オプションだが推奨）: `bright intro`, `emotional build`, `explosive crescendo`
 3. **声質**（必須）: `light cute cheerful female vocal`, `powerful strong female vocal`, `soft melodic male backing`
 
@@ -164,7 +164,13 @@ Sunoで声色・感情・楽器を確実に反映させるため、**歌詞の�
 - **世界観用語の使用**: 大陸名/キャラ名/セイドウ/神器/式神など
 
 ## 8. 楽曲構成
-- **基本構成**: Intro → Verse → Chorus → Verse → Chorus → Bridge → Final Chorus → Outro
+- **基本構成（フルサイズの標準）**: Intro → Verse 1 → Verse 2 → Pre-Chorus → Chorus → Verse 3 → Pre-Chorus 2 → Chorus → Bridge → **Final Pre-Chorus** → Final Chorus → Outro
+- **Final Pre-Chorus（ラストサビ前、必ず入れる）**: Bridge とラストサビの間に置く静かな4行。6th works 05「焚き火のそばで」が見本
+  - 楽器を1〜2個まで減らし、ラストサビのフルバンドとの差を作る
+  - メタタグに `melodic fully sung` と `gently building` を入れる（語り防止）
+    - 例: `[Final Pre-Chorus – koto+guitar only, soft intimate melodic fully sung female vocal, gently building]`
+  - スタイル欄は Style/Refs の構成、Vocal、Arrangement のそれぞれに短く書く（例: `Final soft 4 lines>full Ch` `FinalPre soft intimate` `FinalPre koto+gtr`）
+  - TV size・Short ver では省いてよい
 - **特殊構成**: （例）Aメロ×2 → サビ → Cメロ → 大サビ
 - **転調**: なし/サビで転調/最終サビで+1キー/その他
 - **テンポ変化**: 一定/徐々に上昇/サビで加速/ブリッジで減速
@@ -202,6 +208,7 @@ Sunoで声色・感情・楽器を確実に反映させるため、**歌詞の�
 - [ ] 楽曲ジャンル・BPM・キーの指定
 - [ ] ボーカルスタイル・言語バランスの指定
 - [ ] 楽曲長・構成の指定
+- [ ] **フルサイズなら Final Pre-Chorus（ラストサビ前の静かな4行）が入っているか（8節）**
 - [ ] 中心メッセージ・避けるべき表現の明確化
 - [ ] 既存楽曲との関係性の考慮
 - [ ] **Sunoプロンプト4セクション合計1000文字以内に圧縮可能か確認**
